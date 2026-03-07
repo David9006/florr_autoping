@@ -1,4 +1,0 @@
-[2026-03-05 20:16:19] [INFO    ] discord.client: logging in using static token
-[2026-03-05 20:16:20] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: e0540918e8aa8bc252e867296ecbb706).
-[2026-03-05 20:17:11] [ERROR   ] discord.ext.commands.bot: Ignoring exception in command None
-discord.ext.commands.errors.CommandNotFound: Command "hikotoko" is not found
