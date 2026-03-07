@@ -2,7 +2,9 @@ This is a Discord Bot designed for auto-pinging Super spawn and rift open.
 
 ## Deployment
 
-You need to set the following environmental variables:
+First, run `npm install` to install the dependencies.
+
+Second, you need to set the following environmental variables:
 
 ```
 # .env
